@@ -39,7 +39,7 @@
     "cli-progress": "^3.12.0",
     "commander": "^9.5.0",
     "concurrently": "^7.6.0",
-    "cookie": "^0.5.0",
+    "cookie": "^0.7.0",
     "devcert": "^1.2.0",
     "dotenv": "^16.4.5",
     "finalhandler": "^1.2.0",
@@ -85,7 +85,7 @@
     "@types/wait-on": "^5.3.4",
     "@types/which": "^3.0.4",
     "all-contributors-cli": "^6.26.1",
-    "cypress": "^9.6.0",
+    "cypress": "^15.12.0",
     "husky": "^4.3.8",
     "lint-staged": "^12.4.1",
     "memfs": "^4.9.3",
@@ -94,7 +94,7 @@
     "start-server-and-test": "^2.0.4",
     "supertest": "^6.3.4",
     "typescript": "^5.5.3",
-    "vitest": "^2.0.2"
+    "vitest": "^4.1.0"
   },
   "homepage": "https://github.com/azure/static-web-apps-cli#readme",
   "private": false,
