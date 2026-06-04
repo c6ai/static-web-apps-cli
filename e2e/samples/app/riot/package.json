@@ -29,7 +29,7 @@
     "nyc": "^15.1.0",
     "webpack": "^5.47.1",
     "webpack-cli": "^4.7.2",
-    "webpack-dev-server": "^3.11.2"
+    "webpack-dev-server": "^5.2.4"
   },
   "dependencies": {
     "@riotjs/hot-reload": "^6.0.0",
